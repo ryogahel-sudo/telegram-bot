@@ -9,7 +9,7 @@ from flask import Flask
 # Token'ları buraya yazabilirsin VEYA Render Environment'a ekleyebilirsin.
 # (Render kullanacaksan buraya yazmana gerek yok, Environment'tan çeker)
 TELEGRAM_TOKEN = "9109308799:AAHl4Llis7RjcNVBhCTjZwHpwp3Z-UOPufo"
-OPENROUTER_KEY = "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"
+OPENROUTER_KEY = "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"
 
 # --- FLASK (Render'ın uyanık tutması için sahte web sitesi) ---
 app = Flask(__name__)
