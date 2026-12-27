@@ -9,7 +9,7 @@ from flask import Flask
 # Token'ları buraya yazabilirsin VEYA Render Environment'a ekleyebilirsin.
 # (Render kullanacaksan buraya yazmana gerek yok, Environment'tan çeker)
 TELEGRAM_TOKEN = "9109308799:AAHl4Llis7RjcNVBhCTjZwHpwp3Z-UOPufo"
-OPENROUTER_KEY = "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"
+OPENROUTER_KEY = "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"
 
 # --- FLASK (Render'ın uyanık tutması için sahte web sitesi) ---
 app = Flask(__name__)
@@ -110,7 +110,7 @@ def start(message):
     markup.add(types.KeyboardButton("/karakter"), types.KeyboardButton("/menu"))
     
     bot.reply_to(message, 
-        "🎭 Merhaba! Ben Luna. Benimle sohbet edebilirsin.\n\n"
+        "🎭 Merhaba! Ben Nexus. Benimle sohbet edebilirsin.\n\n"
         "📌 Komutlar:\n"
         "/model - Model değiştir\n"
         "/reset - Hafızayı sıfırla\n"
